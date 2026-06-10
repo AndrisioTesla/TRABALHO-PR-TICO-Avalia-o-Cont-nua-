@@ -1,0 +1,6 @@
+from repositories.user_repository import UserRepository
+from repositories.patient_repository import PatientRepository
+from repositories.doctor_repository import DoctorRepository
+from repositories.appointment_repository import AppointmentRepository
+from repositories.triage_repository import TriageRepository
+from repositories.medical_record_repository import MedicalRecordRepository

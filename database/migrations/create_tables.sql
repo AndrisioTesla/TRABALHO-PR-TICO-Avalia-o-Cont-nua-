@@ -1,0 +1,2 @@
+-- Script SQL para criação manual (opcional, pois o ORM já cria)
+-- Mantenha apenas como referência

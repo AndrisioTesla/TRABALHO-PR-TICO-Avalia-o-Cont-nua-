@@ -1,0 +1,1 @@
+# Pode ser implementado para calcular acurácia e matriz de confusão
